@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 25 декабря 2026 06:50:54
- * Version: 1.0.494
+ * Last Updated: 26 декабря 2026 11:25:36
+ * Version: 1.0.495
  */
 
 public enum LogLevel
